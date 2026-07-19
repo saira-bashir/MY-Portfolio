@@ -5,7 +5,7 @@ export default function Skills() {
     { cat: "Languages", items: ["C++", "C#", "Python", "JavaScript", "R"] },
     { cat: "Frontend", items: ["HTML", "CSS", "Tailwind", "Bootstrap", "React.js"] },
     { cat: "Backend & DB", items: ["Node.js", "MySQL", "Firebase", "Supabase", "RESTful APIs"] },
-    { cat: "Tools & AI", items: ["n8n", "Zapiar","GitHub", "Flutter", "AI Automation"] }
+    { cat: "Tools & AI", items: ["n8n", "Zapiar","GitHub", "AI Automation"] }
   ];
 
   return (
